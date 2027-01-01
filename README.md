@@ -10,6 +10,7 @@ Each folder here is a kit.
 | Kit | Builds | Where it stands |
 |---|---|---|
 | [`unity`](unity/kit.md) | Unity 6 games whose parts talk only through events of EventsPublisher, with UI Toolkit screens | Tried by hand in Unity 6000.6. No game has been built with it on models yet |
+| [`blazor`](blazor/kit.md) | A page in a browser, made with Blazor WebAssembly in C#, on a .NET library you name | Written from two applications that Espalier built before there were kits. None has been built with the kit itself yet |
 
 ## Use one
 
@@ -18,12 +19,14 @@ Each folder here is a kit.
 2. Open Espalier's page. Under **What it is built on**, each kit here is offered. From a
    console, in the new application's folder: `<espalier>\espalier init --kit unity`
 3. Where the kit builds on repositories you do not have yet, nothing is set up, and you
-   are told what to clone.
+   are told what to clone. Where it builds on a library you name, as `blazor` does, give
+   the library's folder: under **Another platform's folder** on the page, or with
+   `--platform <its folder>`.
 4. **This computer** on the page, or `<espalier>\espalier kits`, says which of the
    programs a kit uses are missing. Espalier installs nothing.
 
 The first application on a kit starts a *pack* from the kit's `pack.md`, beside the packs
-you have. The pack is yours: the platform is read into it, and you correct it for your
+you have. A kit for a library you name starts one for each library. The pack is yours: the platform is read into it, and you correct it for your
 computer. The role texts are not copied. Espalier reads them from here in every call, so
 pulling this repository changes what the roles are told in every application on a kit.
 
@@ -56,6 +59,12 @@ folder of its own. What a kit leaves open is asked in each application.
 - Start from a pack whose `pack.md` you have corrected after a real application was built
   on it. Copy that file, blank its `PACK`, `PLATFORM` and `MAINTAINER` lines, and add a
   `kit.md` with a `KIT` and a `FOR` line.
+- A kit for repositories it names lists them in `pack.md` on a `REPOSITORIES` line. A kit
+  for any library of a kind names none. Its `pack.md` then says only how an application
+  is built, and ends with a heading and this line, which holds the place for what the
+  first run reads of the library:
+  `Anything else a role should know before it touches this platform goes here.`
+  Such a kit takes an Espalier that has choice 226 (see its `archive\choices.md`).
 - Add a file under `roles/` only for what a role got wrong without it.
 - `roles/common.md` goes on from the rules every role follows in Espalier's
   `method\roles\common.md`. Where it numbers its rules, it starts after the last of those
