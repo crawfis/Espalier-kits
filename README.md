@@ -11,6 +11,7 @@ Each folder here is a kit.
 |---|---|---|
 | [`unity`](unity/kit.md) | Unity 6 games whose parts talk only through events of EventsPublisher, with UI Toolkit screens | Tried by hand in Unity 6000.6. No game has been built with it on models yet |
 | [`blazor`](blazor/kit.md) | A page in a browser, made with Blazor WebAssembly in C#, on a .NET library you name | Written from two applications that Espalier built before there were kits. None has been built with the kit itself yet |
+| [`godot`](godot/kit.md) | A game made with Godot 4 in C#, everything it shows made in code, on a .NET library you name | Tried by hand with Godot 4.8. No application has been built with Godot on Espalier yet |
 
 ## Use one
 
