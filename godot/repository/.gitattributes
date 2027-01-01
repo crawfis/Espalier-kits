@@ -1,0 +1,24 @@
+# From the godot kit. Espalier copies this into an application's folder where there is
+# none. Change it and it is yours: Espalier then leaves it alone.
+
+* text=auto
+
+# What a Godot project is written in. One kind of line ending, so a file is the same on
+# every computer.
+*.cs text diff=csharp
+*.godot text eol=lf
+*.tscn text eol=lf
+*.tres text eol=lf
+*.gdshader text eol=lf
+*.import text eol=lf
+
+# Never text.
+*.png binary
+*.jpg binary
+*.webp binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.ttf binary
+*.otf binary
+*.glb binary

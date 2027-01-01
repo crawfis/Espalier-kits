@@ -42,6 +42,9 @@ with scenes would be another kit.
   tools in a Claude Code call, under the name `context7`: add it under that name, or
   change the line. With `CLAUDE SAFE MODE: yes` in `machine.md` no server is loaded.
 - Godot's export templates are not needed. A game is started with `godot --path`.
+- Where the game is kept in git: `repository/.gitattributes`, which Espalier copies into
+  the game's folder, keeps Godot's own files to one kind of line ending and marks pictures
+  and sounds as not text. It sends nothing to git's large-file storage.
 
 ## Where it stands
 
