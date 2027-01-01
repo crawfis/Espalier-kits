@@ -42,6 +42,7 @@ Read a kit before you use it. The command that looks for each program is written
 | `pack.md` | How an application on the platform is divided, laid out, built, tried and looked at. A new pack is started from it |
 | `roles/common.md` | What every role is told, after the rules all roles follow |
 | `roles/<role>.md` | What one role is told, after its own text |
+| `repository/` | Files for git that an application on the platform needs, such as `.gitattributes` and `.gitignore`. Espalier copies each into the application's folder where there is none, and never writes over one |
 
 A line for a program:
 

@@ -2,6 +2,7 @@ KIT: unity
 FOR: Unity 6 games whose parts talk through EventsPublisher, with UI Toolkit screens
 NEEDS: Unity's command line | unity --version | Install it, so that `unity --version` answers in a new console.
 NEEDS: a Unity Editor that is installed | unity editors --no-banner | says Editor | Install a Unity 6 Editor with the Unity Hub.
+BETTER WITH: git's large-file storage | git lfs version | says git-lfs | Without it pictures, models and sounds are committed whole.
 
 ## What this kit is
 
@@ -25,6 +26,10 @@ models build, try and photograph it through Unity's own command line, with no wi
   `--platform <folder>` they are looked for in the folder Espalier's own folder is in.
 - Unity's command line, `unity`, and an Editor. `unity editors` also lists releases that
   are not installed, so the line above looks for the folder of one that is.
+- `git lfs`, where the game is kept in git: `repository/.gitattributes`, which Espalier
+  copies into the game's folder, sends pictures, models, sounds and fonts to git's
+  large-file storage. Without it they are committed whole. A host may count what is
+  stored that way against a limit.
 - No `CLAUDE TOOLS` line yet: no server with Unity's documents has been tried in a call.
 
 ## Where it stands
