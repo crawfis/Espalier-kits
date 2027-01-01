@@ -1,0 +1,22 @@
+# From the unity kit. Espalier copies this into an application's folder where there is
+# none. Change it and it is yours: Espalier then leaves it alone.
+#
+# What Unity and the editors write beside a project. The folders a build writes, such as
+# Library and Temp, are left out by the .gitignore in the code folder, which Espalier
+# writes from the pack's BUILD OUTPUT line.
+
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+.vs/
+.utmp/
+[Mm]emoryCaptures/
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
